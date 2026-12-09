@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: serverless-contact-app
+  title: Serverless Contact Application
+  description: Serverless contact application
+  annotations:
+    github.com/project-slug: vignesh1234-vi/serverless-contact-app
+  tags:
+    - serverless
+    - aws
+spec:
+  type: website
+  lifecycle: experimental
+  owner: user:guest
