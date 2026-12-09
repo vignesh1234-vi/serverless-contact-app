@@ -10,7 +10,7 @@ metadata:
     - serverless
     - aws
   links:
-    - url: https://docs.google.com/document/d/1Gw7N8tueQw0sD8V1GpB_UPkqSnR_TxM8TWWxtXUCKns/edit?usp=sharing
+    - url: "https://docs.google.com/document/d/1Gw7N8tueQw0sD8V1GpB_UPkqSnR_TxM8TWWxtXUCKns/edit?usp=sharing"
       title: Serverless Application Documentation
       icon: docs
 spec:
