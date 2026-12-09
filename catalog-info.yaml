@@ -9,6 +9,10 @@ metadata:
   tags:
     - serverless
     - aws
+  links:
+    - url: YOUR_GOOGLE_DOCS_URL
+      title: Serverless Application Documentation
+      icon: docs
 spec:
   type: website
   lifecycle: experimental
